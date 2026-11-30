@@ -531,42 +531,6 @@
       }
     },
     {
-      "id": "francois-ruffin",
-      "name": "François Ruffin",
-      "status": "declare",
-      "statusLabel": "Candidature déclarée",
-      "date": "2026-05-12",
-      "affiliation": "Debout !",
-      "role": "Député de la Somme, président de Debout !",
-      "summary": "François Ruffin a annoncé le 12 mai 2026 sur France Inter qu'il serait candidat en l'absence de primaire de la gauche, puis a maintenu sa candidature après l'abandon de la primaire unitaire en juillet 2026.",
-      "sources": [
-        {
-          "title": "Présidentielle 2027 : « S'il n'y a pas de primaire, moi j'y vais », annonce François Ruffin (LCP)",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-s-il-n-y-a-pas-de-primaire-moi-j-y-vais-annonce-francois-ruffin",
-          "date": "2026-05-12",
-          "kind": "presse"
-        },
-        {
-          "title": "Présidentielle 2027 : qui sont les candidats officiellement déclarés ? (France 24)",
-          "url": "https://www.france24.com/fr/france/20260524-france-presidentielle-2027-qui-sont-les-candidats-officiellement-declares",
-          "date": "2026-10-11",
-          "kind": "presse"
-        },
-        {
-          "title": "Présidentielle 2027 : quel est le dernier décompte des candidats déjà sur la ligne de départ ? (Public Sénat)",
-          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
-          "date": "2026-09-18",
-          "kind": "presse"
-        }
-      ],
-      "officialSite": "https://nouspresident.fr/",
-      "programme": {
-        "state": "partiel",
-        "url": "https://nouspresident.fr/notre-programme/"
-      },
-      "hatvp": "https://www.hatvp.fr/fiche-nominative/?declarant=ruffin-francois"
-    },
-    {
       "id": "dominique-de-villepin",
       "name": "Dominique de Villepin",
       "status": "declare",
@@ -771,6 +735,26 @@
           "title": "Présidentielle 2027 : qui sont les principaux candidats déjà déclarés ? (Toute l'Europe)",
           "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
           "date": "2026-11-09",
+          "kind": "presse"
+        }
+      ]
+    },
+    {
+      "id": "francois-ruffin",
+      "name": "François Ruffin",
+      "date": "2026-11-21",
+      "summary": "François Ruffin a retiré le 21 novembre 2026, par un communiqué, sa candidature à la présidentielle, qu'il avait annoncée le 12 mai 2026, sans apporter son soutien à un autre candidat.",
+      "sources": [
+        {
+          "title": "François Ruffin se retire de la présidentielle 2027 sans soutenir aucun des candidats de gauche encore en lice (LCP)",
+          "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+          "date": "2026-11-21",
+          "kind": "presse"
+        },
+        {
+          "title": "Présidentielle 2027 : François Ruffin jette l'éponge face à « l'impasse » de sa campagne (France 24)",
+          "url": "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature",
+          "date": "2026-11-21",
           "kind": "presse"
         }
       ]

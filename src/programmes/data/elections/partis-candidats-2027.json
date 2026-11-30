@@ -3,38 +3,6 @@
   "lastVerified": "2026-11-10",
   "parties": [
     {
-      "id": "debout",
-      "name": "Debout !",
-      "shortName": "Debout !",
-      "foundedYear": 2025,
-      "leader": {
-        "name": "François Ruffin",
-        "role": "Président"
-      },
-      "candidateId": "francois-ruffin",
-      "description": "Mouvement lancé à Paris le 28 juin 2025 par le député de la Somme François Ruffin, ancien élu La France insoumise, comme déclinaison nationale de son parti Picardie Debout.",
-      "sources": [
-        {
-          "title": "François Ruffin lance son nouveau mouvement, « Debout », avec 2027 dans le viseur (AFP, France 24)",
-          "url": "https://www.france24.com/fr/info-en-continu/20250628-fran%C3%A7ois-ruffin-lance-son-nouveau-mouvement-debout-avec-2027-dans-le-viseur",
-          "date": "2025-06-28",
-          "kind": "presse"
-        },
-        {
-          "title": "Debout !, « Notre mouvement » (consulté)",
-          "url": "https://www.debout.fr/notre-mouvement/",
-          "date": "2026-11-10",
-          "kind": "declaration"
-        },
-        {
-          "title": "François Ruffin : « Mon adversaire s'appelle Jordan Bardella de Monaco » (Public Sénat)",
-          "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/francois-ruffin-mon-adversaire-sappelle-jordan-bardella-de-monaco-e0",
-          "date": "2026-06-16",
-          "kind": "presse"
-        }
-      ]
-    },
-    {
       "id": "debout-la-france",
       "name": "Debout la France",
       "shortName": "DLF",

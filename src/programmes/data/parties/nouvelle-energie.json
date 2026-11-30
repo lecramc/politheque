@@ -9,7 +9,7 @@
     "source": null
   },
   "family": "Droite (presse de référence : droite libérale ; pas de classement académique dédié ; le mouvement se définit comme « une droite libre, indépendante et fière d'assumer une vision libérale »)",
-  "description": "Nouvelle Énergie est le parti fondé à Cannes par David Lisnard (association déclarée en septembre 2014) et déployé au niveau national à partir de juin 2021 ; il est présidé par David Lisnard, maire de Cannes depuis 2014 et président de l'Association des maires de France (AMF) depuis novembre 2021. Il n'a pas de groupe parlementaire : la députée Alexandra Martin, élue en 2024 sous la double étiquette Droite républicaine et Nouvelle Énergie, siège au groupe Droite républicaine, et plusieurs sénateurs s'en réclament, souvent en double appartenance. David Lisnard a quitté Les Républicains et confirmé sa candidature à la présidentielle le 31 mars 2026.",
+  "description": "Nouvelle Énergie est le parti fondé à Cannes par David Lisnard (association déclarée en septembre 2014) et déployé au niveau national à partir de juin 2021 ; il est présidé par David Lisnard, maire de Cannes depuis 2014 et président de l'Association des maires de France (AMF) depuis novembre 2021, réélu à ce poste le 25 novembre 2026. Il n'a pas de groupe parlementaire : la députée Alexandra Martin, élue en 2024 sous la double étiquette Droite républicaine et Nouvelle Énergie, siège au groupe Droite républicaine, et plusieurs sénateurs s'en réclament, souvent en double appartenance. David Lisnard a quitté Les Républicains et confirmé sa candidature à la présidentielle le 31 mars 2026.",
   "foundedYear": 2014,
   "leader": {
     "name": "David Lisnard",
@@ -103,6 +103,18 @@
           "title": "Banque des Territoires / Localtis (T. Beurey, C. Mallet), « David Lisnard élu à la tête de l'Association des maires de France »",
           "url": "https://www.banquedesterritoires.fr/david-lisnard-elu-la-tete-de-lassociation-des-maires-de-france",
           "date": "2021-11-17",
+          "kind": "presse"
+        },
+        {
+          "title": "Public Sénat, « David Lisnard largement réélu à la tête de l'Association des maires de France »",
+          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france",
+          "date": "2026-11-25",
+          "kind": "presse"
+        },
+        {
+          "title": "Le JDD, « Congrès des maires : David Lisnard réélu haut la main à la tête de l'AMF »",
+          "url": "https://www.lejdd.fr/politique/congres-des-maires-david-lisnard-reelu-haut-la-main-a-la-tete-de-lamf-189657",
+          "date": "2026-11-25",
           "kind": "presse"
         }
       ]

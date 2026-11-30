@@ -112,7 +112,7 @@ describe('Feature: intégrité des autres partis présentant un candidat', () =>
       expect(NOT_CONSTITUTED, party.id).not.toContain(party.id);
       expect(candidateIds, party.id).toContain(party.candidateId);
     }
-    expect(otherParties.parties).toHaveLength(10);
+    expect(otherParties.parties).toHaveLength(9);
   });
 
   it('should source every card and invent no missing field', () => {

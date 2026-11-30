@@ -1261,61 +1261,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "debout",
-      "name": "Debout !",
-      "ministry": {
-        "bloc": "Gauche",
-        "nuance": "LDVG — Divers gauche (listes)",
-        "note": "Pas de nuance propre : nommé dans le commentaire de la nuance de listes LDVG (Divers gauche), c'est-à-dire dans une nuance générique du bloc gauche. Aucune liste municipale de 2026 identifiable comme liste de Debout ! n'a été trouvée dans les fichiers officiels.",
-        "sources": [
-          {
-            "title": "Circulaire du ministre de l'Intérieur relative à l'attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d'arrondissements des 15 et 22 mars 2026 (NOR INTP2602966C), annexes 1 (nuances individuelles), 2 (nuances de listes) et 3 (blocs de clivages)",
-            "url": "https://www.legifrance.gouv.fr/circulaire/id/45645",
-            "date": "2026-02-02",
-            "kind": "statistique"
-          },
-          {
-            "title": "Même circulaire, texte intégral et annexes (PDF numérisé, Légifrance)",
-            "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45645/CIRC",
-            "date": "2026-02-02",
-            "kind": "statistique"
-          }
-        ]
-      },
-      "ministryNullReason": null,
-      "press": {
-        "label": "Gauche",
-        "note": "Presse seulement : franceinfo (famille « Gauche ») et l'AFP, qui présente François Ruffin comme une « figure de l'union de la gauche ». Aucun politiste trouvé.",
-        "scholars": [],
-        "sources": [
-          {
-            "title": "PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ? (franceinfo, classement par « famille politique », liste au 9 novembre 2026)",
-            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-            "date": "2026-11-09",
-            "kind": "presse"
-          },
-          {
-            "title": "François Ruffin lance son nouveau mouvement, « Debout », avec 2027 dans le viseur (AFP, France 24)",
-            "url": "https://www.france24.com/fr/info-en-continu/20250628-fran%C3%A7ois-ruffin-lance-son-nouveau-mouvement-debout-avec-2027-dans-le-viseur",
-            "date": "2025-06-28",
-            "kind": "presse"
-          }
-        ]
-      },
-      "pressNullReason": null,
-      "party": {
-        "text": "Se présente comme un « mouvement national présidé par François Ruffin ».",
-        "sources": [
-          {
-            "title": "Debout !, « Notre mouvement » (consulté)",
-            "url": "https://www.debout.fr/notre-mouvement/",
-            "date": "2026-11-10",
-            "kind": "declaration"
-          }
-        ]
-      }
     }
   ]
 }

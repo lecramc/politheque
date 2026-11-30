@@ -84,12 +84,12 @@
     "contextMore": "La réforme de 2023 a prévu de porter progressivement l'âge légal de départ de 62 à 64 ans ; la loi de financement de la Sécurité sociale pour 2026 a suspendu ce relèvement, l'âge restant fixé à 62 ans et 9 mois jusqu'au 1er janvier 2028. Le système de retraite par répartition dépend du rapport entre actifs et retraités, qui se dégrade avec le vieillissement de la population. Les règles de l'assurance chômage ont été resserrées à plusieurs reprises depuis 2019, en dernier lieu pour les ruptures conventionnelles en 2026. Le chômage est reparti à la hausse depuis 2025, ce qui alimente les débats sur le pouvoir d'achat et l'emploi.",
     "keyFigures": [
       {
-        "label": "Taux de chômage au sens du BIT (2e trimestre 2026)",
-        "value": "8,3 % de la population active (2,7 millions de personnes)",
+        "label": "Taux de chômage au sens du BIT (3e trimestre 2026)",
+        "value": "8,2 % de la population active (2,6 millions de personnes)",
         "source": {
-          "title": "Insee – Informations rapides : chômage au sens du BIT, 2e trimestre 2026",
-          "url": "https://www.insee.fr/fr/statistiques/9032359",
-          "date": "2026-08-07",
+          "title": "Insee – Informations rapides : chômage au sens du BIT, 3e trimestre 2026",
+          "url": "https://www.insee.fr/fr/statistiques/9118603",
+          "date": "2026-11-10",
           "kind": "statistique"
         }
       },

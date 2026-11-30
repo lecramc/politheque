@@ -89,7 +89,7 @@ export const QUESTIONS: Question[] = [
     statement:
       "Il faut continuer d'encadrer les loyers dans les villes où se loger coûte le plus cher.",
     shortLabel: "Continuer d'encadrer les loyers dans les villes chères",
-    help: "Depuis 2019 à Paris, puis dans d'autres territoires (Lille, Lyon et Villeurbanne, Bordeaux, Montpellier, Grenoble, Plaine Commune, Est Ensemble, Pays basque), environ 70 communes plafonnent les loyers du parc privé, ce qui concerne 1,2 million de locataires selon la Cour des comptes. Cette expérimentation prend fin le 24 novembre 2026 : le Sénat a voté le 21 octobre 2026, par 325 voix contre 17, sa prolongation de deux ans sans nouvelles villes, et l'Assemblée doit se prononcer le 18 novembre. Un rapport remis au gouvernement en mai 2026 estime la baisse des loyers à 2 à 4 % dans les villes les plus tendues ; les opposants estiment que le plafonnement réduit le nombre de logements proposés à la location.",
+    help: "Depuis 2019 à Paris, puis dans d'autres territoires (Lille, Lyon et Villeurbanne, Bordeaux, Montpellier, Grenoble, Plaine Commune, Est Ensemble, Pays basque), environ 70 communes plafonnent les loyers du parc privé, ce qui concerne 1,2 million de locataires selon la Cour des comptes. Cette expérimentation prend fin le 24 novembre 2026 : le Sénat a voté le 21 octobre 2026, par 325 voix contre 17, sa prolongation de deux ans sans nouvelles villes, et l'Assemblée l'a adoptée définitivement le 19 novembre 2026, par 148 voix contre 95. Un rapport remis au gouvernement en mai 2026 estime la baisse des loyers à 2 à 4 % dans les villes les plus tendues ; les opposants estiment que le plafonnement réduit le nombre de logements proposés à la location.",
     axis: 'economique',
     direction: -1,
   },
