@@ -120,34 +120,6 @@
       "hatvp": "https://www.hatvp.fr/fiche-nominative/?declarant=bertrand-xavier"
     },
     {
-      "id": "karim-bouamrane",
-      "name": "Karim Bouamrane",
-      "status": "declare",
-      "statusLabel": "Candidature déclarée",
-      "date": "2026-06-09",
-      "affiliation": "Membre du PS, sans son investiture",
-      "role": "Maire de Saint-Ouen-sur-Seine",
-      "summary": "Karim Bouamrane a déclaré sa candidature le 9 juin 2026 sur France Inter.",
-      "sources": [
-        {
-          "title": "Présidentielle 2027 : qui est Karim Bouamrane, le maire socialiste de Saint-Ouen (LCP)",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-qui-est-karim-bouamrane-le-maire-socialiste-de-saint-ouen-et-nouveau",
-          "date": "2026-06-09",
-          "kind": "presse"
-        },
-        {
-          "title": "Le maire de Saint-Ouen Karim Bouamrane annonce être candidat pour être le prochain président de la République (Europe 1, AFP)",
-          "url": "https://www.europe1.fr/politique/le-maire-de-saint-ouen-karim-bouamrane-annonce-etre-candidat-pour-etre-le-prochain-president-de-la-republique-943214",
-          "date": "2026-06-09",
-          "kind": "presse"
-        }
-      ],
-      "programme": {
-        "state": "inconnu"
-      },
-      "hatvp": "https://www.hatvp.fr/fiche-nominative/?declarant=bouamrane-karim-18983"
-    },
-    {
       "id": "juan-branco",
       "name": "Juan Branco",
       "status": "declare",
@@ -755,6 +727,26 @@
           "title": "Présidentielle 2027 : François Ruffin jette l'éponge face à « l'impasse » de sa campagne (France 24)",
           "url": "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature",
           "date": "2026-11-21",
+          "kind": "presse"
+        }
+      ]
+    },
+    {
+      "id": "karim-bouamrane",
+      "name": "Karim Bouamrane",
+      "date": "2026-12-03",
+      "summary": "Karim Bouamrane a retiré le 3 décembre 2026, sur BFMTV, sa candidature à la présidentielle, qu'il avait déclarée le 9 juin 2026, et a apporté son soutien à Raphaël Glucksmann.",
+      "sources": [
+        {
+          "title": "Karim Bouamrane annonce le retrait de sa candidature et dit soutenir Raphaël Glucksmann (ICI, Radio France)",
+          "url": "https://www.ici.fr/ile-de-france/seine-saint-denis-93/karim-bouamrane-annonce-le-retrait-de-sa-candidature-et-dit-soutenir-raphael-glucksmann-4223046",
+          "date": "2026-12-03",
+          "kind": "presse"
+        },
+        {
+          "title": "Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann (franceinfo)",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html",
+          "date": "2026-12-03",
           "kind": "presse"
         }
       ]

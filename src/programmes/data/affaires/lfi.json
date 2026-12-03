@@ -549,14 +549,20 @@
       "facts": {
         "start": "2026-03-26"
       },
-      "status": "proces-en-cours",
+      "status": "condamnation-recours-non-documente",
       "steps": [
         {
-          "date": "2026-07",
-          "kind": "renvoi",
+          "date": "2026-11-30",
+          "kind": "jugement",
           "court": "Tribunal correctionnel de Paris",
-          "decision": "Rima Hassan, députée européenne LFI, a été jugée les 19 et 20 octobre 2026 par le tribunal correctionnel de Paris pour apologie du terrorisme en ligne, pour un message du 26 mars 2026 reprenant une phrase attribuée à l'un des auteurs de l'attentat de l'aéroport de Lod en 1972. Le parquet a requis dix mois d'emprisonnement avec sursis et deux ans d'inéligibilité ; décision le 30 novembre 2026. Une procédure distincte pour stupéfiants, ouverte lors de sa garde à vue, a été classée après analyse (CBD).",
-          "outcome": null,
+          "decision": "Le 30 novembre 2026, le tribunal correctionnel de Paris a condamné Rima Hassan, députée européenne LFI, à six mois d'emprisonnement avec sursis pour apologie du terrorisme en ligne, pour un message du 26 mars 2026 reprenant une phrase attribuée à l'un des auteurs de l'attentat de l'aéroport de Lod en 1972. Le tribunal n'a pas prononcé de peine d'inéligibilité ; le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité. La décision n'est pas définitive. Une procédure distincte pour stupéfiants, ouverte lors de sa garde à vue, a été classée après analyse (CBD).",
+          "outcome": "condamnation",
+          "penalties": [
+            {
+              "kind": "autre",
+              "label": "Six mois d'emprisonnement avec sursis ; pas de peine d'inéligibilité (le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité)"
+            }
+          ],
           "sources": [
             {
               "title": "Paris Match Belgique (AFP), « Ouverture à Paris du procès de l'Insoumise Rima Hassan pour apologie du terrorisme »",
@@ -575,17 +581,24 @@
               "url": "https://www.politis.fr/articles/2026/07/justice-pour-garantir-la-serenite-des-debats-le-proces-de-rima-hassan-pour-apologie-du-terrorisme-renvoye/",
               "date": "2026-07",
               "kind": "presse"
+            },
+            {
+              "title": "France 24 (AFP), « Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme »",
+              "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+              "date": "2026-11-30",
+              "kind": "presse"
+            },
+            {
+              "title": "Le Club des Juristes, « Rima Hassan : condamnée à six mois de prison avec sursis pour apologie du terrorisme »",
+              "url": "https://www.leclubdesjuristes.com/en-bref/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-18751/",
+              "date": "2026-11-30",
+              "kind": "presse"
             }
           ]
         }
       ],
       "pendingRemedy": null,
-      "nextStep": {
-        "label": "Délibéré du tribunal correctionnel",
-        "expected": "2026-11-30",
-        "precision": "annoncee",
-        "sources": []
-      },
+      "nextStep": null,
       "sources": [
         {
           "title": "Paris Match Belgique (AFP), « Ouverture à Paris du procès de l'Insoumise Rima Hassan pour apologie du terrorisme »",
@@ -604,9 +617,21 @@
           "url": "https://www.politis.fr/articles/2026/07/justice-pour-garantir-la-serenite-des-debats-le-proces-de-rima-hassan-pour-apologie-du-terrorisme-renvoye/",
           "date": "2026-07",
           "kind": "presse"
+        },
+        {
+          "title": "France 24 (AFP), « Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme »",
+          "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+          "date": "2026-11-30",
+          "kind": "presse"
+        },
+        {
+          "title": "Le Club des Juristes, « Rima Hassan : condamnée à six mois de prison avec sursis pour apologie du terrorisme »",
+          "url": "https://www.leclubdesjuristes.com/en-bref/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-18751/",
+          "date": "2026-11-30",
+          "kind": "presse"
         }
       ],
-      "lastVerified": "2026-11-04"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "lfi-melenchon-assistants-parlement-europeen",

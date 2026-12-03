@@ -399,7 +399,7 @@
   {
     "id": "temps-de-parole",
     "question": "Les candidats ont-ils le même temps de parole à la radio et à la télévision ?",
-    "answer": "Pas pendant toute la campagne. De la publication de la liste des candidats à la veille de la campagne officielle, les radios et télévisions appliquent le principe d'équité. Pendant la campagne officielle, c'est l'égalité. Le 9 juillet 2026, l'Arcom a indiqué qu'elle publierait ses recommandations pour 2027 à l'automne.",
+    "answer": "Pas pendant toute la campagne. Selon la recommandation de l'Arcom du 4 novembre 2026, les radios et télévisions appliquent l'équité du temps de parole du 4 janvier au 15 mars 2027, puis l'équité du temps de parole et d'antenne jusqu'au 4 avril. L'égalité s'applique pendant la campagne officielle : du 5 au 16 avril, puis du 19 au 30 avril.",
     "related": ["election-presidentielle", "desinformation"],
     "sources": [
       {
@@ -409,9 +409,15 @@
         "kind": "statistique"
       },
       {
-        "title": "Pluralisme politique : l'Arcom publie son rapport sur la campagne des municipales et précise les modalités de mesure des temps de parole des personnalités politiques",
-        "url": "https://www.arcom.fr/presse/pluralisme-politique-larcom-publie-son-rapport-sur-la-campagne-des-municipales-et-precise-les-modalites-de-mesure-des-temps-de-parole-des-personnalites-politiques",
-        "date": "2026-07-09",
+        "title": "Recommandation du 4 novembre 2026 de l'Arcom aux services de communication audiovisuelle en vue de l'élection du Président de la République",
+        "url": "https://www.arcom.fr/se-documenter/espace-juridique/decisions/recommandation-du-4-novembre-2026-de-larcom-aux-services-de-communication-audiovisuelle-en-vue-de-lelection-du-president-de-la-republique",
+        "date": "2026-11-19",
+        "kind": "statistique"
+      },
+      {
+        "title": "Élection présidentielle 2027 : les règles fixées par l'Arcom",
+        "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+        "date": "2026-12-03",
         "kind": "statistique"
       }
     ],

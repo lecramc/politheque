@@ -358,7 +358,7 @@
       "roleAtTheTime": "Ministre de l'Intérieur, président de l'UMP puis candidat à la présidentielle de 2007",
       "category": "probite",
       "offences": [
-        "Association de malfaiteurs (relaxé de corruption passive, recel de détournement de fonds publics libyens et financement illégal de campagne)"
+        "Association de malfaiteurs (relaxé en appel de corruption passive, au titre de l'immunité présidentielle, et de financement illégal de campagne)"
       ],
       "facts": {
         "start": "2005",
@@ -367,15 +367,15 @@
       "status": "condamnation-non-definitive",
       "steps": [
         {
-          "date": "2025-09-25",
+          "date": "2026-11-30",
           "kind": "arret-appel",
-          "court": "appel devant la cour d'appel de Paris",
-          "decision": "Le 25 septembre 2025, le tribunal correctionnel de Paris a déclaré coupable Nicolas Sarkozy d'association de malfaiteurs et l'a relaxé des chefs de corruption passive, recel de détournement de fonds publics libyens et financement illégal de campagne. Il a fait appel ; la cour d'appel de Paris rendra son arrêt le 30 novembre 2026. Il conteste les faits.",
+          "court": "cour d'appel de Paris",
+          "decision": "Le 30 novembre 2026, la cour d'appel de Paris a déclaré coupable Nicolas Sarkozy d'association de malfaiteurs et l'a condamné à cinq ans d'emprisonnement, sans mandat de dépôt, et à 100 000 € d'amende, avec une privation du droit de vote de cinq ans assortie de l'exécution provisoire. Elle l'a relaxé de corruption passive, au titre de l'immunité présidentielle, et de financement illégal de campagne. Ses avocats ont annoncé un pourvoi en cassation, qui suspend la peine d'emprisonnement. En première instance, le 25 septembre 2025, le tribunal correctionnel de Paris l'avait déjà déclaré coupable d'association de malfaiteurs. Il conteste les faits.",
           "outcome": "condamnation",
           "penalties": [
             {
               "kind": "autre",
-              "label": "Cinq ans d'emprisonnement avec mandat de dépôt à effet différé et exécution provisoire, 100 000 € d'amende, cinq ans d'inéligibilité (première instance)"
+              "label": "En appel : cinq ans d'emprisonnement sans mandat de dépôt, 100 000 € d'amende, privation du droit de vote pendant cinq ans avec exécution provisoire, et cinq ans d'inéligibilité (LCP) ou d'interdiction d'exercer une fonction publique (franceinfo) selon les sources. En première instance (25 septembre 2025) : cinq ans d'emprisonnement avec mandat de dépôt à effet différé, 100 000 € d'amende, cinq ans d'inéligibilité"
             }
           ],
           "sources": [
@@ -414,20 +414,33 @@
               "url": "https://latele.ch/articles/sept-ans-de-prison-requis-contre-sarkozy-au-proces-libyen-en-appel",
               "date": "2026-05-13",
               "kind": "presse"
+            },
+            {
+              "title": "Affaire du financement libyen : condamné à cinq ans de prison en appel, Nicolas Sarkozy se pourvoit en cassation (Public Sénat)",
+              "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel",
+              "date": "2026-11-30",
+              "kind": "presse"
+            },
+            {
+              "title": "Financement libyen de la campagne de 2007 : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme (LCP)",
+              "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans",
+              "date": "2026-11-30",
+              "kind": "presse"
+            },
+            {
+              "title": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen (franceinfo)",
+              "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-dans-l-affaire-des-soupcons-de-financement-libyen_8306859.html",
+              "date": "2026-11-30",
+              "kind": "presse"
             }
           ]
         }
       ],
       "pendingRemedy": {
-        "kind": "appel",
+        "kind": "pourvoi-en-cassation",
         "filedBy": "plusieurs"
       },
-      "nextStep": {
-        "label": "Arrêt de la cour d'appel de Paris (procès en appel du financement libyen)",
-        "expected": "2026-11-30",
-        "precision": "annoncee",
-        "sources": []
-      },
+      "nextStep": null,
       "sources": [
         {
           "title": "« Affaire libyenne » : tout comprendre des condamnations (Politis)",
@@ -464,9 +477,27 @@
           "url": "https://latele.ch/articles/sept-ans-de-prison-requis-contre-sarkozy-au-proces-libyen-en-appel",
           "date": "2026-05-13",
           "kind": "presse"
+        },
+        {
+          "title": "Affaire du financement libyen : condamné à cinq ans de prison en appel, Nicolas Sarkozy se pourvoit en cassation (Public Sénat)",
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel",
+          "date": "2026-11-30",
+          "kind": "presse"
+        },
+        {
+          "title": "Financement libyen de la campagne de 2007 : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme (LCP)",
+          "url": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans",
+          "date": "2026-11-30",
+          "kind": "presse"
+        },
+        {
+          "title": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen (franceinfo)",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-dans-l-affaire-des-soupcons-de-financement-libyen_8306859.html",
+          "date": "2026-11-30",
+          "kind": "presse"
         }
       ],
-      "lastVerified": "2026-11-04"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "lr-sarkozy-retractation-takieddine",

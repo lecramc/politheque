@@ -855,8 +855,8 @@
     "term": "Temps de parole",
     "definition": "Pendant l'élection présidentielle, les radios et télévisions doivent respecter des règles de temps de parole entre candidats : l'équité, puis l'égalité stricte pendant la campagne officielle. L'Arcom contrôle ces règles.",
     "more": [
-      "Le principe d'équité s'applique de la publication de la liste des candidats jusqu'à la veille de la campagne officielle. Le principe d'égalité s'applique ensuite, jusqu'au tour où l'élection est acquise.",
-      "Le 9 juillet 2026, l'Arcom a annoncé qu'elle publierait à l'automne ses recommandations pour l'élection présidentielle de 2027."
+      "Selon la recommandation de l'Arcom du 4 novembre 2026, publiée le 19 novembre, les radios et télévisions appliquent l'équité du temps de parole du 4 janvier au 15 mars 2027, puis l'équité du temps de parole et du temps d'antenne du 16 mars au 4 avril, après la publication de la liste des candidats.",
+      "L'égalité du temps de parole et du temps d'antenne s'applique du 5 au 16 avril 2027 pour le premier tour, puis du 19 au 30 avril pour le second tour. La recommandation vise aussi certains services à la demande, dont des chaînes de créateurs de contenus."
     ],
     "related": ["election-presidentielle", "desinformation"],
     "sources": [
@@ -867,9 +867,15 @@
         "kind": "statistique"
       },
       {
-        "title": "Pluralisme politique : l'Arcom publie son rapport sur la campagne des municipales et précise les modalités de mesure des temps de parole des personnalités politiques",
-        "url": "https://www.arcom.fr/presse/pluralisme-politique-larcom-publie-son-rapport-sur-la-campagne-des-municipales-et-precise-les-modalites-de-mesure-des-temps-de-parole-des-personnalites-politiques",
-        "date": "2026-07-09",
+        "title": "Recommandation du 4 novembre 2026 de l'Arcom aux services de communication audiovisuelle en vue de l'élection du Président de la République",
+        "url": "https://www.arcom.fr/se-documenter/espace-juridique/decisions/recommandation-du-4-novembre-2026-de-larcom-aux-services-de-communication-audiovisuelle-en-vue-de-lelection-du-president-de-la-republique",
+        "date": "2026-11-19",
+        "kind": "statistique"
+      },
+      {
+        "title": "Élection présidentielle 2027 : les règles fixées par l'Arcom",
+        "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+        "date": "2026-12-03",
         "kind": "statistique"
       }
     ],
