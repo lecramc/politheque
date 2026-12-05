@@ -4,19 +4,19 @@
     "amo": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip"
   },
   "licence": "Licence Ouverte / Open Licence (Etalab)",
-  "extraitLe": "2026-11-30",
+  "extraitLe": "2026-12-05",
   "publieLe": {
-    "scrutins": "2026-11-30",
-    "amo": "2026-11-30"
+    "scrutins": "2026-12-05",
+    "amo": "2026-12-05"
   },
   "sha256": {
-    "scrutins": "b8d5da414f49efa12269b97915b0a0f9b9416a64273642942510bf80c6673c7f",
-    "amo": "c68ca4c36ac068634f6f3444d660856a7421a6faa02076fe11fab168ae8dd177"
+    "scrutins": "9208b94af301c500f5236a8af6e1f74fb7e8395a656a3aa2ad5f3d1151cb69f4",
+    "amo": "9fed73b0ac8dda7f8fe701a2959b6f5a3508a3eabfbfb7e857b795f02374e6c5"
   },
-  "scrutins": 368,
-  "votes": 87735,
+  "scrutins": 381,
+  "votes": 89385,
   "premier": "2024-10-08",
-  "dernier": "2026-11-26",
+  "dernier": "2026-12-04",
   "versionScript": "1.0.0",
   "regles": [
     "R1 : vote sur l'ensemble d'un projet ou d'une proposition de loi, ou sur une proposition de résolution, quelle que soit la formulation du titre",
