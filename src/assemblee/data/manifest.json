@@ -6,17 +6,17 @@
   "licence": "Licence Ouverte / Open Licence (Etalab)",
   "extraitLe": "2026-12-16",
   "publieLe": {
-    "scrutins": "2026-12-15",
-    "amo": "2026-12-15"
+    "scrutins": "2026-12-16",
+    "amo": "2026-12-16"
   },
   "sha256": {
-    "scrutins": "e049071f448510a82d0f5fa4661e44539aad8eddfdb1629eeb9b0a6abf1e55f5",
-    "amo": "85e884f95c9cbf6f80fc6b7f7cfa4e078d7e093ee107100d532b5e354ea90eb3"
+    "scrutins": "adf9018ff84d86b2a94f1807fdae3a9f0949da6fd282f09a83400d1d17c9bb22",
+    "amo": "877c55d7ff7fbefba13ea25b101b6723ffa81e51638f866fd34ff7dbb6e790bb"
   },
-  "scrutins": 400,
-  "votes": 93374,
+  "scrutins": 401,
+  "votes": 93520,
   "premier": "2024-10-08",
-  "dernier": "2026-12-15",
+  "dernier": "2026-12-16",
   "versionScript": "1.0.0",
   "regles": [
     "R1 : vote sur l'ensemble d'un projet ou d'une proposition de loi, ou sur une proposition de résolution, quelle que soit la formulation du titre",
