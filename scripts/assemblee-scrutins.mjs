@@ -71,11 +71,32 @@ const hashOf = (value) => crypto.createHash('sha256').update(JSON.stringify(valu
 // Sources : téléchargement ou dossier fourni
 // ---------------------------------------------------------------------------------------------
 
+// Le serveur de l'Assemblée coupe parfois la connexion en plein transfert (« other side closed ») ou
+// répond 5xx : on retente, avec une attente croissante, avant d'abandonner. Une erreur 4xx est
+// définitive (adresse fausse) et n'est pas retentée.
+const DOWNLOAD_ATTEMPTS = 4;
+const RETRY_DELAYS_MS = [10_000, 30_000, 90_000];
+
 const download = async (url, file) => {
-  const response = await fetch(url);
-  if (!response.ok) fail(`téléchargement impossible (${response.status}) : ${url}`);
-  fs.writeFileSync(file, Buffer.from(await response.arrayBuffer()));
-  return response.headers.get('last-modified');
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const response = await fetch(url);
+      if (response.status >= 400 && response.status < 500) {
+        fail(`téléchargement impossible (${response.status}) : ${url}`);
+      }
+      if (!response.ok) throw new Error(`réponse ${response.status}`);
+      fs.writeFileSync(file, Buffer.from(await response.arrayBuffer()));
+      return response.headers.get('last-modified');
+    } catch (error) {
+      const reason = error?.cause?.message ?? error?.message ?? String(error);
+      if (attempt >= DOWNLOAD_ATTEMPTS) {
+        fail(`téléchargement impossible après ${attempt} essais (${reason}) : ${url}`);
+      }
+      const delay = RETRY_DELAYS_MS[attempt - 1];
+      console.warn(`téléchargement interrompu (${reason}), nouvel essai dans ${delay / 1000} s : ${url}`);
+      await new Promise((resolve) => setTimeout(resolve, delay));
+    }
+  }
 };
 
 const toIsoDate = (httpDate) => {

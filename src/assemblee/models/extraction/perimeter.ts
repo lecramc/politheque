@@ -31,7 +31,7 @@ const FINANCE_PART =
 /** Têtes de titre reconnues (titre normalisé : minuscules, apostrophes droites). */
 const PART_OF_FINANCE_BILL = new RegExp(`^(?:l'ensemble (?:de )+)?la ${FINANCE_PART}`);
 const WHOLE_TEXT = new RegExp(
-  `^(?:l'ensemble (?:(?:de )+la|du) |le (?=projet)|la (?=proposition))${TEXT}`
+  `^(?:l'ensemble (?:(?:de )*la|du) |le (?=projet)|la (?=proposition))${TEXT}`
 );
 const SINGLE_ARTICLE = new RegExp(`^l'article unique (?:de la|du) ${TEXT}`);
 const GOVERNMENT_DECLARATION = /^la déclaration (?:de politique générale )?du gouvernement\b/;

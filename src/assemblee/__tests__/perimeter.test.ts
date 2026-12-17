@@ -36,6 +36,14 @@ describe('Feature: périmètre — la nature du vote, pas la rédaction du titre
     expect(classifyScrutin(withTitle("l'ensemble de de la proposition de loi X."))).toMatchObject({
       regles: ['R1'],
     });
+    // Titre officiel du n° 10181 (décembre 2026), publié un temps sans « de ».
+    const missingDe =
+      "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales (première lecture).";
+    expect(classifyScrutin(withTitle(missingDe, { type: 'SPS' }))).toMatchObject({
+      regles: ['R1'],
+      categorie: 'texte',
+    });
+    expect(isUnclassifiedSolemn(withTitle(missingDe, { type: 'SPS' }))).toBe(false);
   });
 
   it('should include a vote on a bill whose title does not start with « l’ensemble »', () => {
