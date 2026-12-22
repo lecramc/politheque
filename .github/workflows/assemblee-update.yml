@@ -48,15 +48,20 @@ jobs:
       # --guard : échec, sans rien écrire, si le nombre de scrutins baisse ou si le nombre de votes
       # sans place (70 aujourd'hui, collisions de sièges de la source) augmente.
       - name: Télécharger et régénérer les données
-        run: node scripts/assemblee-scrutins.mjs --download --guard
+        id: extraction
+        # `shell: bash` active pipefail : l'échec du script n'est pas masqué par `tee`.
+        shell: bash
+        run: node scripts/assemblee-scrutins.mjs --download --guard 2>&1 | tee "$RUNNER_TEMP/extraction.log"
 
       # Suite complète : les données de l'Assemblée sont lues par d'autres pages (fiches partis, etc.).
       # Seul le contrôle des échéances judiciaires est sauté : il échoue quand le temps passe, sans
       # lien avec les votes, et il est relancé à part en fin de tâche, sans bloquer la publication.
       - name: Tests
+        id: tests
+        shell: bash
         env:
           SKIP_EDITORIAL_DEADLINES: '1'
-        run: npx vitest run
+        run: npx vitest run 2>&1 | tee "$RUNNER_TEMP/tests.log"
 
       - name: Vérifier le périmètre des changements
         id: changes
@@ -87,6 +92,7 @@ jobs:
           fi
 
       - name: Commiter et pousser
+        id: push
         if: steps.changes.outputs.commit == 'true'
         env:
           BASE_SHA: ${{ steps.base.outputs.sha }}
@@ -117,9 +123,29 @@ jobs:
       # Signal, jamais blocage : une échéance judiciaire dépassée de plus de 10 jours apparaît en
       # avertissement sur l'exécution, après la publication des votes.
       - name: Échéances éditoriales (signalement)
+        id: deadlines
         continue-on-error: true
         run: |
           if ! npx vitest run src/programmes/__tests__/data-integrity.test.ts -t "announced next step overdue"; then
             echo "::warning::Une prochaine étape de procédure judiciaire est dépassée de plus de 10 jours : mettre à jour prive/docs/affaires puis npm run affaires:promote."
             exit 1
           fi
+
+      # Toujours exécuté (échec et délai dépassé compris), jamais bloquant : un souci de Telegram ne
+      # fait pas échouer la mise à jour. Sans secrets configurés, l'étape ne fait rien.
+      - name: Prévenir sur Telegram
+        if: always()
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
+          OUTCOME_EXTRACTION: ${{ steps.extraction.outcome }}
+          OUTCOME_TESTS: ${{ steps.tests.outcome }}
+          OUTCOME_PUSH: ${{ steps.push.outcome }}
+          OUTCOME_DEADLINES: ${{ steps.deadlines.outcome }}
+          BASE_SHA: ${{ steps.base.outputs.sha }}
+          LOG_EXTRACTION: ${{ runner.temp }}/extraction.log
+          LOG_TESTS: ${{ runner.temp }}/tests.log
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: node scripts/notify-telegram.mjs
