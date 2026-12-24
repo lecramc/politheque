@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-24-budget-2027-indique-comme-definitivement-adopte",
+    "date": "2026-12-24",
+    "kind": "mise-a-jour",
+    "pages": ["/comprendre/pouvoirs-du-president", "/comprendre/budget-dette"],
+    "summary": "Budget 2027 : indiqué comme définitivement adopté le 18 décembre 2026, au lieu d'en cours d'examen."
+  },
+  {
+    "id": "2026-12-24-affaire-des-assistants-parlementaires-apres-le-r",
+    "date": "2026-12-24",
+    "kind": "mise-a-jour",
+    "pages": ["/partis/rn/procedures-judiciaires"],
+    "summary": "Affaire des assistants parlementaires : après le rejet le 16 décembre 2026 des questions prioritaires de constitutionnalité, prochaine audience de la Cour de cassation le 4 mars 2027."
+  },
+  {
+    "id": "2026-12-24-sebastien-delogu-jugement-du-11-decembre-2026-ap",
+    "date": "2026-12-24",
+    "kind": "mise-a-jour",
+    "pages": ["/partis/lfi/procedures-judiciaires"],
+    "summary": "Sébastien Delogu : jugement du 11 décembre 2026, appel annoncé. Rima Hassan : appel annoncé le 10 décembre 2026 contre le jugement du 30 novembre."
+  },
+  {
+    "id": "2026-12-24-bernard-cazeneuve-passe-dans-les-candidatures-re",
+    "date": "2026-12-24",
+    "kind": "retrait",
+    "pages": ["/elections/presidentielle-2027/candidats"],
+    "summary": "Bernard Cazeneuve passé dans les candidatures retirées après son soutien à Raphaël Glucksmann le 18 décembre 2026."
+  },
+  {
+    "id": "2026-12-24-candidature-de-marine-tondelier-indiquee-comme-r",
+    "date": "2026-12-24",
+    "kind": "mise-a-jour",
+    "pages": ["/partis/ecologistes", "/elections/presidentielle-2027/candidats"],
+    "summary": "Candidature de Marine Tondelier indiquée comme retirée le 13 décembre 2026, après le vote des adhérents des Écologistes en faveur d'un accord avec La France insoumise."
+  },
+  {
+    "id": "2026-12-24-procuration-la-demande-doit-desormais-etre-faite",
+    "date": "2026-12-24",
+    "kind": "mise-a-jour",
+    "pages": ["/elections/presidentielle-2027/voter"],
+    "summary": "Procuration : la demande doit désormais être faite au plus tard le vendredi précédant chaque tour, à minuit (9 et 23 avril 2027). La page indiquait qu'aucune date limite n'était fixée."
+  },
+  {
+    "id": "2026-12-24-scrutin-avance-aux-11-et-25-avril-2027-au-lieu-d",
+    "date": "2026-12-24",
+    "kind": "mise-a-jour",
+    "pages": [
+      "/elections/presidentielle-2027",
+      "/elections/presidentielle-2027/voter",
+      "/comprendre/election-presidentielle"
+    ],
+    "summary": "Scrutin avancé aux 11 et 25 avril 2027 (au lieu des 18 avril et 2 mai) : dates, inscription (5 mars), parrainages (5 mars), agenda, questions fréquentes et lexique mis à jour."
+  },
+  {
     "id": "2026-12-03-financement-libyen-la-cour-d-appel-de-paris-a-co",
     "date": "2026-12-03",
     "kind": "mise-a-jour",

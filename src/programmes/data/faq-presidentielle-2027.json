@@ -2,15 +2,23 @@
   {
     "id": "quand-vote-t-on",
     "question": "Quand a lieu l'élection présidentielle de 2027 ?",
-    "answer": "Le premier tour a lieu le dimanche 18 avril 2027 et le second tour le dimanche 2 mai 2027. En Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française, on vote la veille, les samedis 17 avril et 1er mai 2027.",
-    "more": ["Ces dates ont été fixées par le Conseil des ministres du 1er juillet 2026."],
+    "answer": "Le premier tour a lieu le dimanche 11 avril 2027 et le second tour le dimanche 25 avril 2027. En Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française, on vote la veille, les samedis 10 avril et 24 avril 2027.",
+    "more": [
+      "La présidence de la République a annoncé ces dates le 23 décembre 2026. Elles remplacent celles du 1er juillet 2026, les 18 avril et 2 mai."
+    ],
     "related": ["election-presidentielle"],
     "sources": [
       {
-        "title": "Élection présidentielle 2027 : les dates sont connues",
+        "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
         "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-        "date": "2026-07-02",
+        "date": "2026-12-23",
         "kind": "statistique"
+      },
+      {
+        "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+        "date": "2026-12-23",
+        "kind": "presse"
       },
       {
         "title": "Vote d'un Français installé à l'étranger",
@@ -24,21 +32,27 @@
   {
     "id": "decret-de-convocation",
     "question": "Les dates sont-elles officielles ?",
-    "answer": "Elles ont été fixées par le Conseil des ministres du 1er juillet 2026. Le décret qui convoque officiellement les électeurs doit être publié au moins dix semaines avant le premier tour, soit au plus tard le 7 février 2027 (date calculée à partir de cette règle).",
+    "answer": "Les dates des 11 et 25 avril 2027 ont été annoncées par la présidence de la République le 23 décembre 2026. Le décret qui convoque officiellement les électeurs doit être publié au moins dix semaines avant le premier tour, soit au plus tard le 31 janvier 2027.",
     "calculated": [
       {
         "label": "Date au plus tard de publication du décret de convocation des électeurs",
-        "date": "2027-02-07",
-        "rule": "Au moins dix semaines avant le premier tour (loi n° 62-1292 du 6 novembre 1962, article 1er bis), soit 70 jours avant le 18 avril 2027."
+        "date": "2027-01-31",
+        "rule": "Au moins dix semaines avant le premier tour (loi n° 62-1292 du 6 novembre 1962, article 1er bis), soit 70 jours avant le 11 avril 2027."
       }
     ],
     "related": ["election-presidentielle"],
     "sources": [
       {
-        "title": "Élection présidentielle 2027 : les dates sont connues",
+        "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
         "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-        "date": "2026-07-02",
+        "date": "2026-12-23",
         "kind": "statistique"
+      },
+      {
+        "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+        "date": "2026-12-23",
+        "kind": "presse"
       },
       {
         "title": "Loi n° 62-1292 du 6 novembre 1962 relative à l'élection du Président de la République au suffrage universel (article 1er bis)",
@@ -73,20 +87,20 @@
   {
     "id": "date-limite-inscription",
     "question": "Jusqu'à quand peut-on s'inscrire sur les listes électorales ?",
-    "answer": "Jusqu'au vendredi 12 mars 2027 inclus pour voter dès le premier tour. Cette date est calculée à partir de la règle : la demande doit être déposée au plus tard le sixième vendredi avant le scrutin. Depuis le 1er juillet 2026, c'est la même date en ligne, en mairie et par courrier.",
+    "answer": "Jusqu'au vendredi 5 mars 2027 inclus pour voter dès le premier tour. La règle : la demande doit être déposée au plus tard le sixième vendredi avant le scrutin. Depuis le 1er juillet 2026, c'est la même date en ligne, en mairie et par courrier.",
     "more": [
-      "Certaines personnes peuvent s'inscrire jusqu'au dixième jour avant le premier tour, soit le 8 avril 2027 (date calculée) : jeunes ayant 18 ans après le 12 mars, personnes mutées ou parties à la retraite, militaires rendus à la vie civile, personnes devenues françaises ou ayant retrouvé le droit de vote après cette date."
+      "Certaines personnes peuvent s'inscrire jusqu'au dixième jour avant le premier tour, soit le 1er avril 2027 : jeunes ayant 18 ans après le 5 mars, personnes mutées ou parties à la retraite, militaires rendus à la vie civile, personnes devenues françaises ou ayant retrouvé le droit de vote après cette date."
     ],
     "calculated": [
       {
         "label": "Date limite d'inscription sur les listes électorales",
-        "date": "2027-03-12",
-        "rule": "Sixième vendredi précédant le scrutin (code électoral, article L17), même date en ligne, en mairie et par courrier depuis le 1er juillet 2026 (décret n° 2026-493 du 12 juin 2026), appliqué au premier tour du 18 avril 2027."
+        "date": "2027-03-05",
+        "rule": "Sixième vendredi précédant le scrutin (code électoral, article L17), même date en ligne, en mairie et par courrier depuis le 1er juillet 2026 (décret n° 2026-493 du 12 juin 2026), appliqué au premier tour du 11 avril 2027."
       },
       {
         "label": "Date limite d'inscription dans les cas dérogatoires (18 ans atteints tardivement, mutation, naturalisation…)",
-        "date": "2027-04-08",
-        "rule": "Dixième jour précédant le premier tour (code électoral, articles L30 à L32), appliqué au premier tour du 18 avril 2027."
+        "date": "2027-04-01",
+        "rule": "Dixième jour précédant le premier tour (code électoral, articles L30 à L32), appliqué au premier tour du 11 avril 2027."
       }
     ],
     "related": ["voter-2027"],
@@ -104,9 +118,9 @@
         "kind": "statistique"
       },
       {
-        "title": "Élections : peut-on s'inscrire sur la liste électorale et voter la même année ?",
+        "title": "Jusqu’à quelle date peut-on s’inscrire sur les listes électorales pour pouvoir voter à l’élection présidentielle de 2027 ?",
         "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
-        "date": "2026-08-13",
+        "date": "2026-12-23",
         "kind": "statistique"
       }
     ],
@@ -140,9 +154,9 @@
         "kind": "statistique"
       },
       {
-        "title": "Élections : peut-on s'inscrire sur la liste électorale et voter la même année ?",
+        "title": "Jusqu’à quelle date peut-on s’inscrire sur les listes électorales pour pouvoir voter à l’élection présidentielle de 2027 ?",
         "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
-        "date": "2026-08-13",
+        "date": "2026-12-23",
         "kind": "statistique"
       }
     ],
@@ -154,7 +168,7 @@
     "answer": "Oui. Vous choisissez un autre électeur, qui vote à votre place dans votre bureau de vote. La demande se fait sur Maprocuration, puis au commissariat ou à la gendarmerie pour vérifier votre identité, ou entièrement en ligne avec une identité numérique France Identité certifiée.",
     "more": [
       "En France, un électeur ne peut détenir qu'une seule procuration établie en France.",
-      "Aucune date limite n'est fixée, mais il est conseillé de faire la démarche le plus tôt possible."
+      "La demande doit être faite au plus tard le vendredi précédant chaque tour, à minuit : le 9 avril 2027 pour le premier tour et le 23 avril 2027 pour le second."
     ],
     "related": ["voter-2027"],
     "sources": [
@@ -168,6 +182,12 @@
         "title": "Décret n° 2025-1059 du 3 novembre 2025 relatif à la dématérialisation complète de l'établissement et de la résiliation d'une procuration",
         "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533291",
         "date": "2025-11-07",
+        "kind": "statistique"
+      },
+      {
+        "title": "Une date limite est instaurée pour le dépôt des demandes de procuration",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19184",
+        "date": "2026-12-23",
         "kind": "statistique"
       }
     ],
@@ -237,13 +257,13 @@
   {
     "id": "parrainages",
     "question": "Combien de parrainages faut-il, et jusqu'à quand ?",
-    "answer": "Il faut au moins 500 parrainages d'élus, de 30 départements ou collectivités d'outre-mer au minimum, sans dépasser un dixième pour un même département. Ils doivent arriver au Conseil constitutionnel au plus tard le vendredi 12 mars 2027 à 18 heures : date calculée (sixième vendredi avant le premier tour), à confirmer par le décret de convocation.",
+    "answer": "Il faut au moins 500 parrainages d'élus, de 30 départements ou collectivités d'outre-mer au minimum, sans dépasser un dixième pour un même département. Ils doivent arriver au Conseil constitutionnel au plus tard le vendredi 5 mars 2027 à 18 heures : date calculée (sixième vendredi avant le premier tour), à confirmer par le décret de convocation.",
     "calculated": [
       {
         "label": "Date limite de réception des parrainages par le Conseil constitutionnel",
-        "date": "2027-03-12",
+        "date": "2027-03-05",
         "time": "18:00",
-        "rule": "Sixième vendredi précédant le premier tour, à 18 heures (loi n° 62-1292 du 6 novembre 1962, article 3), appliqué au premier tour du 18 avril 2027."
+        "rule": "Sixième vendredi précédant le premier tour, à 18 heures (loi n° 62-1292 du 6 novembre 1962, article 3), appliqué au premier tour du 11 avril 2027."
       }
     ],
     "related": ["election-presidentielle"],
@@ -323,7 +343,7 @@
   {
     "id": "second-tour",
     "question": "Que se passe-t-il au second tour ?",
-    "answer": "Si personne n'a la majorité absolue au premier tour, un second tour a lieu quatorze jours plus tard, le 2 mai 2027. Seuls les deux candidats arrivés en tête peuvent s'y présenter, après d'éventuels retraits. Celui ou celle qui obtient le plus de voix est élu.",
+    "answer": "Si personne n'a la majorité absolue au premier tour, un second tour a lieu quatorze jours plus tard, le 25 avril 2027. Seuls les deux candidats arrivés en tête peuvent s'y présenter, après d'éventuels retraits. Celui ou celle qui obtient le plus de voix est élu.",
     "related": ["election-presidentielle"],
     "sources": [
       {
@@ -333,10 +353,16 @@
         "kind": "statistique"
       },
       {
-        "title": "Élection présidentielle 2027 : les dates sont connues",
+        "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
         "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-        "date": "2026-07-02",
+        "date": "2026-12-23",
         "kind": "statistique"
+      },
+      {
+        "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+        "date": "2026-12-23",
+        "kind": "presse"
       }
     ],
     "lastVerified": "2026-11-08"
@@ -399,7 +425,7 @@
   {
     "id": "temps-de-parole",
     "question": "Les candidats ont-ils le même temps de parole à la radio et à la télévision ?",
-    "answer": "Pas pendant toute la campagne. Selon la recommandation de l'Arcom du 4 novembre 2026, les radios et télévisions appliquent l'équité du temps de parole du 4 janvier au 15 mars 2027, puis l'équité du temps de parole et d'antenne jusqu'au 4 avril. L'égalité s'applique pendant la campagne officielle : du 5 au 16 avril, puis du 19 au 30 avril.",
+    "answer": "Non. L'Arcom impose l'équité à partir du 4 janvier 2027, puis l'égalité pendant la campagne officielle. Sa recommandation du 4 novembre 2026 a été rédigée pour les anciennes dates du scrutin, les 18 avril et 2 mai.",
     "related": ["election-presidentielle", "desinformation"],
     "sources": [
       {
@@ -419,6 +445,12 @@
         "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
         "date": "2026-12-03",
         "kind": "statistique"
+      },
+      {
+        "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+        "date": "2026-12-23",
+        "kind": "presse"
       }
     ],
     "lastVerified": "2026-11-08"

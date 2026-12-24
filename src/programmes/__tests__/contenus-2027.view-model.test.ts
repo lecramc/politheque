@@ -77,8 +77,8 @@ describe('Feature: view-model de la page « Comment voter »', () => {
     expect(vm.sections).toHaveLength(9);
     expect(vm.sections[0].section.id).toBe('qui-peut-voter');
     expect(vm.sections[1].calculated.map((c) => c.text)).toEqual([
-      'vendredi 12 mars 2027',
-      'jeudi 8 avril 2027',
+      'vendredi 5 mars 2027',
+      'jeudi 1er avril 2027',
     ]);
   });
 

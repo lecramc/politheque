@@ -38,10 +38,10 @@ describe('Feature: dates clés à l’agenda', () => {
 
   it('should only contain the dates already sourced in the data, in calendar order', () => {
     expect(events.map((e) => e.date)).toEqual([
-      '2027-03-12',
-      '2027-04-08',
-      '2027-04-18',
-      '2027-05-02',
+      '2027-03-05',
+      '2027-04-01',
+      '2027-04-11',
+      '2027-04-25',
     ]);
   });
 
@@ -82,8 +82,8 @@ describe('Feature: fichier .ics', () => {
     expect(ics.startsWith('BEGIN:VCALENDAR\r\nVERSION:2.0\r\n')).toBe(true);
     expect(ics.endsWith('END:VCALENDAR\r\n')).toBe(true);
     expect(ics.replace(/\r\n/g, '')).not.toMatch(/[\r\n]/);
-    expect(ics).toContain('DTSTART;VALUE=DATE:20270312\r\nDTEND;VALUE=DATE:20270313\r\n');
-    expect(ics).toContain('DTSTART;VALUE=DATE:20270502\r\nDTEND;VALUE=DATE:20270503\r\n');
+    expect(ics).toContain('DTSTART;VALUE=DATE:20270305\r\nDTEND;VALUE=DATE:20270306\r\n');
+    expect(ics).toContain('DTSTART;VALUE=DATE:20270425\r\nDTEND;VALUE=DATE:20270426\r\n');
     expect((ics.match(/BEGIN:VEVENT/g) ?? []).length).toBe(4);
   });
 

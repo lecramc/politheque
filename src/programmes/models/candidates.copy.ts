@@ -38,6 +38,7 @@ export const CANDIDATE_STATUS_LABELS: Record<CandidacyStatus | DeclaredCandidate
   investi: 'Investiture par son parti',
   designe: 'Désignation par son parti',
   pressenti: 'Candidature envisagée',
+  retire: 'Candidature retirée',
 };
 
 /** Phrases de la page des candidats ; les dates sont déjà formatées par le service. */

@@ -1,13 +1,19 @@
 {
   "id": "voter-2027",
   "title": "Comment voter à l'élection présidentielle de 2027",
-  "summary": "Le premier tour a lieu le 18 avril 2027 et le second le 2 mai 2027. Pour voter, inscrivez-vous au plus tard le vendredi 12 mars 2027 (date calculée selon la règle du sixième vendredi avant le scrutin) ; si vous êtes absent, donnez procuration.",
+  "summary": "Le premier tour a lieu le 11 avril 2027 et le second le 25 avril 2027. Pour voter, inscrivez-vous au plus tard le vendredi 5 mars 2027 ; si vous êtes absent, donnez procuration.",
   "summarySources": [
     {
-      "title": "Élection présidentielle 2027 : les dates sont connues",
+      "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-      "date": "2026-07-02",
+      "date": "2026-12-23",
       "kind": "statistique"
+    },
+    {
+      "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+      "date": "2026-12-23",
+      "kind": "presse"
     },
     {
       "title": "Code électoral, article L17",
@@ -50,24 +56,24 @@
       "id": "s-inscrire",
       "title": "S'inscrire sur les listes électorales",
       "paragraphs": [
-        "Pour voter dès le premier tour, inscrivez-vous au plus tard le vendredi 12 mars 2027. Cette date est calculée à partir de la règle : la demande doit être déposée au plus tard le sixième vendredi avant le scrutin.",
+        "Pour voter dès le premier tour, inscrivez-vous au plus tard le vendredi 5 mars 2027. La règle : la demande doit être déposée au plus tard le sixième vendredi avant le scrutin.",
         "Trois façons de s'inscrire, avec la même date limite depuis le 1er juillet 2026 :\n- en ligne, sur service-public.fr (à partir de 18 ans) ;\n- en mairie ;\n- par courrier (la mairie doit recevoir le dossier avant la date limite)."
       ],
       "more": [
         "Il faut un justificatif d'identité et un justificatif de domicile de moins de trois mois. En mairie ou par courrier, on remplit aussi le formulaire cerfa n° 12669.",
         "Si vous avez déménagé, il faut vous inscrire dans votre nouvelle commune. Après la date limite, vous ne pourrez pas voter dans la nouvelle commune pour cette élection ; si vous êtes encore inscrit dans l'ancienne, vous pouvez y voter, par exemple par procuration.",
-        "Certaines personnes peuvent s'inscrire jusqu'au dixième jour avant le premier tour, soit le 8 avril 2027 (date calculée) : personnes mutées ou parties à la retraite après le 12 mars, militaires rendus à la vie civile, personnes devenues françaises ou ayant retrouvé le droit de vote après cette date."
+        "Certaines personnes peuvent s'inscrire jusqu'au dixième jour avant le premier tour, soit le 1er avril 2027 : personnes mutées ou parties à la retraite après le 5 mars, militaires rendus à la vie civile, personnes devenues françaises ou ayant retrouvé le droit de vote après cette date."
       ],
       "calculated": [
         {
           "label": "Date limite d'inscription",
-          "date": "2027-03-12",
-          "rule": "Sixième vendredi précédant le scrutin (code électoral, article L17), appliqué au premier tour du 18 avril 2027."
+          "date": "2027-03-05",
+          "rule": "Sixième vendredi précédant le scrutin (code électoral, article L17), appliqué au premier tour du 11 avril 2027."
         },
         {
           "label": "Date limite dans les cas dérogatoires",
-          "date": "2027-04-08",
-          "rule": "Dixième jour précédant le premier tour (code électoral, articles L30 à L32), appliqué au premier tour du 18 avril 2027."
+          "date": "2027-04-01",
+          "rule": "Dixième jour précédant le premier tour (code électoral, articles L30 à L32), appliqué au premier tour du 11 avril 2027."
         }
       ],
       "sources": [
@@ -84,9 +90,9 @@
           "kind": "statistique"
         },
         {
-          "title": "Élections : peut-on s'inscrire sur la liste électorale et voter la même année ?",
+          "title": "Jusqu’à quelle date peut-on s’inscrire sur les listes électorales pour pouvoir voter à l’élection présidentielle de 2027 ?",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
-          "date": "2026-08-13",
+          "date": "2026-12-23",
           "kind": "statistique"
         },
         {
@@ -123,8 +129,8 @@
         "Pour voter, il faut avoir 18 ans au plus tard la veille du scrutin."
       ],
       "more": [
-        "Si vous n'avez pas été inscrit d'office (recensement non fait ou tardif), il faut faire la démarche vous-même, avant le 12 mars 2027.",
-        "Si vous avez 18 ans après le 12 mars 2027 mais avant la veille du premier tour, vous pouvez vous inscrire jusqu'au 8 avril 2027 (date calculée), en mairie : l'inscription en ligne n'est pas possible dans ce cas.",
+        "Si vous n'avez pas été inscrit d'office (recensement non fait ou tardif), il faut faire la démarche vous-même, avant le 5 mars 2027.",
+        "Si vous avez 18 ans après le 5 mars 2027 mais avant la veille du premier tour, vous pouvez vous inscrire jusqu'au 1er avril 2027, en mairie : l'inscription en ligne n'est pas possible dans ce cas.",
         "Si vous avez 18 ans entre les deux tours, vous ne pouvez voter qu'au second tour.",
         "Votre carte électorale vous est remise lors d'une cérémonie de citoyenneté ou envoyée par courrier, au plus tard trois jours avant le scrutin."
       ],
@@ -142,9 +148,9 @@
           "kind": "statistique"
         },
         {
-          "title": "Élections : peut-on s'inscrire sur la liste électorale et voter la même année ?",
+          "title": "Jusqu’à quelle date peut-on s’inscrire sur les listes électorales pour pouvoir voter à l’élection présidentielle de 2027 ?",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
-          "date": "2026-08-13",
+          "date": "2026-12-23",
           "kind": "statistique"
         }
       ]
@@ -159,7 +165,7 @@
       "more": [
         "En France, une même personne ne peut détenir qu'une seule procuration établie en France.",
         "La procuration peut valoir pour un seul tour, pour les deux tours, ou pour une durée maximale d'un an. Pour avoir deux personnes différentes au premier et au second tour, il faut faire deux procurations.",
-        "Aucune date limite n'est fixée, mais faites la démarche le plus tôt possible pour qu'elle soit transmise à temps à votre mairie.",
+        "La demande doit être faite au plus tard le vendredi précédant chaque tour, à minuit (décret du 9 décembre 2026) : le 9 avril 2027 pour le premier tour et le 23 avril 2027 pour le second. Faites la démarche le plus tôt possible pour qu'elle soit transmise à temps à votre mairie.",
         "Si vous ne pouvez pas vous déplacer pour raison de santé ou de handicap, vous pouvez demander par écrit qu'un policier ou un gendarme vienne vérifier votre identité chez vous.",
         "Depuis le décret du 3 novembre 2025, la procuration entièrement en ligne est ouverte à toutes les élections politiques, à condition d'utiliser France Identité."
       ],
@@ -174,6 +180,12 @@
           "title": "Décret n° 2025-1059 du 3 novembre 2025 relatif à la dématérialisation complète de l'établissement et de la résiliation d'une procuration",
           "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533291",
           "date": "2025-11-07",
+          "kind": "statistique"
+        },
+        {
+          "title": "Une date limite est instaurée pour le dépôt des demandes de procuration",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19184",
+          "date": "2026-12-23",
           "kind": "statistique"
         }
       ]

@@ -13,7 +13,7 @@
     }
   },
   "family": "Gauche (écologie politique pour la presse et les ouvrages de référence ; bloc « gauche » du nuancier du ministère de l'Intérieur ; le parti se réclame de « l'écologie politique » et ne conteste pas cette étiquette)",
-  "description": "Les Écologistes sont issus des Verts, fondés en 1984, devenus Europe Écologie Les Verts (EELV) en 2010 puis Les Écologistes en 2023 ; le parti est dirigé par la secrétaire nationale Marine Tondelier. Yannick Jadot a obtenu 4,63 % des suffrages exprimés au premier tour de la présidentielle 2022 (Conseil constitutionnel) et la liste conduite par Marie Toussaint 5,50 % aux européennes de 2024. Membre du Nouveau Front populaire en 2024, le parti siège à l'Assemblée au sein du groupe Écologiste et social, qui compte aussi des élus d'autres formations. Les adhérents votent du 10 au 13 décembre 2026 sur le maintien d'une candidature autonome.",
+  "description": "Les Écologistes sont issus des Verts, fondés en 1984, devenus Europe Écologie Les Verts (EELV) en 2010 puis Les Écologistes en 2023 ; le parti est dirigé par la secrétaire nationale Marine Tondelier. Yannick Jadot a obtenu 4,63 % des suffrages exprimés au premier tour de la présidentielle 2022 (Conseil constitutionnel) et la liste conduite par Marie Toussaint 5,50 % aux européennes de 2024. Membre du Nouveau Front populaire en 2024, le parti siège à l'Assemblée au sein du groupe Écologiste et social, qui compte aussi des élus d'autres formations. Ses adhérents ont approuvé le 13 décembre 2026 un accord avec La France insoumise en soutien à Jean-Luc Mélenchon pour 2027.",
   "foundedYear": 1984,
   "leader": {
     "name": "Marine Tondelier",
@@ -500,7 +500,7 @@
       },
       {
         "name": "Marine Tondelier",
-        "role": "Secrétaire nationale d'EELV puis des Écologistes depuis le 10 décembre 2022, réélue le 18 avril 2025 (73 % des suffrages exprimés) ; candidate désignée pour 2027",
+        "role": "Secrétaire nationale d'EELV puis des Écologistes depuis le 10 décembre 2022, réélue le 18 avril 2025 (73 % des suffrages exprimés) ; désignée pour 2027, candidature retirée le 13 décembre 2026",
         "background": "Née en 1986 dans le Pas-de-Calais, elle adhère à EELV en 2009. Conseillère municipale d'opposition à Hénin-Beaumont à partir de 2014, face au maire FN Steeve Briois, elle est élue à la tête du parti le 10 décembre 2022 avec 90,8 % des votes des adhérents, succédant à Julien Bayou ; c'est sous sa direction qu'EELV prend le nom « Les Écologistes » en octobre 2023.",
         "sources": [
           {
@@ -1252,38 +1252,26 @@
   "candidacies": {
     "presidentielle-2027": {
       "candidateName": "Marine Tondelier",
-      "status": "designe",
-      "statusLabel": "Candidate désignée",
-      "candidate": "Marine Tondelier a été désignée en décembre 2025 par un vote des adhérents (86 % des voix) pour représenter Les Écologistes à la primaire de la gauche. Le conseil fédéral du 21 septembre 2026 a maintenu cette investiture jusqu'au vote des adhérents, du 10 au 13 décembre 2026, qui doit trancher entre une candidature autonome et le ralliement à un autre candidat de gauche.",
-      "candidateDate": "2025-12-08",
-      "candidateSummary": "Marine Tondelier a été désignée le 8 décembre 2025 par un vote des adhérents des Écologistes, puis maintenue comme candidate par le conseil fédéral du 21 septembre 2026 jusqu'au vote des adhérents du 10 au 13 décembre 2026.",
+      "status": "retire",
+      "statusLabel": "Candidature retirée",
+      "candidate": "Marine Tondelier, désignée en décembre 2025 par un vote des adhérents (86 % des voix), a retiré sa candidature le 13 décembre 2026. Les adhérents des Écologistes ont approuvé ce jour-là, à 67 % des suffrages exprimés, l'accord de coalition avec La France insoumise : le parti soutient la candidature de Jean-Luc Mélenchon.",
+      "candidateDate": "2026-12-13",
+      "candidateSummary": "Marine Tondelier a retiré sa candidature le 13 décembre 2026, après l'approbation par les adhérents des Écologistes, à 67 % des suffrages exprimés, d'un accord de coalition avec La France insoumise en soutien à Jean-Luc Mélenchon.",
       "candidateSources": [
         {
-          "title": "Sans surprise, Tondelier représentera les Ecologistes à la primaire de la gauche (France 24, AFP)",
-          "url": "https://www.france24.com/fr/info-en-continu/20251208-sans-surprise-tondelier-repr%C3%A9sentera-les-ecologistes-%C3%A0-la-primaire-de-la-gauche",
-          "date": "2025-12-08",
+          "title": "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67% (LCP)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+          "date": "2026-12-13",
           "kind": "presse"
         },
         {
-          "title": "Marine Tondelier désignée sans surprise pour représenter le parti Les Ecologistes à la primaire de la gauche (franceinfo)",
-          "url": "https://www.franceinfo.fr/politique/eelv/presidentielle-2027-sans-surprise-marine-tondelier-a-ete-designee-pour-representer-les-ecologistes-a-la-primaire-de-la-gauche_7666159.html",
-          "date": "2025-12-08",
-          "kind": "presse"
-        },
-        {
-          "title": "Candidature à la présidentielle : pas de choix définitif des Écologistes avant la mi-décembre (LCP)",
-          "url": "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi",
-          "date": "2026-09-21",
-          "kind": "presse"
-        },
-        {
-          "title": "Présidentielle 2027 : les Écologistes reportent l'heure du choix à décembre, Marine Tondelier toujours en lice (Public Sénat)",
-          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice",
-          "date": "2026-09-21",
+          "title": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle (franceinfo)",
+          "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+          "date": "2026-12-13",
           "kind": "presse"
         }
       ],
-      "programmeStatus": "Programme présidentiel 2027 « Pour une prospérité écologique », présenté le 13 juillet 2026 (557 propositions selon Reporterre ; présentation datée du 13 juillet par l'AFP). Les mesures sont citées d'après le document du parti et des comptes rendus de presse. Le maintien d'une candidature autonome sera tranché par les adhérents du 10 au 13 décembre 2026.",
+      "programmeStatus": "Programme présidentiel 2027 « Pour une prospérité écologique », présenté le 13 juillet 2026 (557 propositions selon Reporterre ; présentation datée du 13 juillet par l'AFP). Les mesures sont citées d'après le document du parti et des comptes rendus de presse. Depuis le 13 décembre 2026, Les Écologistes font campagne pour Jean-Luc Mélenchon, autour d'un programme commun négocié avec La France insoumise.",
       "programmeState": "publie",
       "officialSite": "https://marinetondelier.fr/",
       "programmeUrl": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",

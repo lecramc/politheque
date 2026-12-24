@@ -16,25 +16,37 @@
   "rounds": [
     {
       "label": "1er tour",
-      "date": "2027-04-18",
+      "date": "2027-04-11",
       "sources": [
         {
-          "title": "Élection présidentielle 2027 : les dates sont connues",
+          "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
           "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-          "date": "2026-07-02",
+          "date": "2026-12-23",
           "kind": "statistique"
+        },
+        {
+          "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+          "date": "2026-12-23",
+          "kind": "presse"
         }
       ]
     },
     {
       "label": "2nd tour",
-      "date": "2027-05-02",
+      "date": "2027-04-25",
       "sources": [
         {
-          "title": "Élection présidentielle 2027 : les dates sont connues",
+          "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
           "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-          "date": "2026-07-02",
+          "date": "2026-12-23",
           "kind": "statistique"
+        },
+        {
+          "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+          "date": "2026-12-23",
+          "kind": "presse"
         }
       ]
     }
@@ -42,7 +54,7 @@
   "keyDates": [
     {
       "label": "Date limite de dépôt des 500 parrainages au Conseil constitutionnel (6e vendredi avant le 1er tour, 18 h — date calculée, à confirmer par le décret de convocation)",
-      "date": "2027-03-12",
+      "date": "2027-03-05",
       "sources": [
         {
           "title": "Loi n° 62-1292 du 6 novembre 1962, article 3",
@@ -60,7 +72,7 @@
     },
     {
       "label": "Date limite d'inscription sur les listes électorales, en ligne comme en mairie (6e vendredi avant le scrutin — date calculée)",
-      "date": "2027-03-12",
+      "date": "2027-03-05",
       "sources": [
         {
           "title": "Inscription sur les listes électorales : des changements à partir de juillet 2026",
@@ -69,10 +81,16 @@
           "kind": "statistique"
         },
         {
-          "title": "Élection présidentielle 2027 : les dates sont connues",
+          "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
           "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-          "date": "2026-07-02",
+          "date": "2026-12-23",
           "kind": "statistique"
+        },
+        {
+          "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+          "date": "2026-12-23",
+          "kind": "presse"
         }
       ]
     }

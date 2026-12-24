@@ -781,7 +781,7 @@
     "term": "Décret de convocation des électeurs",
     "definition": "Le décret de convocation fixe officiellement la date d'une élection. Pour l'élection présidentielle, il doit être publié au moins dix semaines avant le premier tour.",
     "more": [
-      "Pour 2027, les dates ont été annoncées après le Conseil des ministres du 1er juillet 2026 : le 18 avril et le 2 mai 2027."
+      "Pour 2027, la présidence de la République a annoncé le 23 décembre 2026 les dates du 11 et du 25 avril 2027, à la place des 18 avril et 2 mai."
     ],
     "related": ["election-presidentielle"],
     "sources": [
@@ -792,10 +792,16 @@
         "kind": "statistique"
       },
       {
-        "title": "Élection présidentielle 2027 : les dates sont connues",
+        "title": "Élection présidentielle de 2027 : les nouvelles dates annoncées",
         "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
-        "date": "2026-07-02",
+        "date": "2026-12-23",
         "kind": "statistique"
+      },
+      {
+        "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+        "date": "2026-12-23",
+        "kind": "presse"
       }
     ],
     "lastVerified": "2026-11-08"
@@ -855,8 +861,8 @@
     "term": "Temps de parole",
     "definition": "Pendant l'élection présidentielle, les radios et télévisions doivent respecter des règles de temps de parole entre candidats : l'équité, puis l'égalité stricte pendant la campagne officielle. L'Arcom contrôle ces règles.",
     "more": [
-      "Selon la recommandation de l'Arcom du 4 novembre 2026, publiée le 19 novembre, les radios et télévisions appliquent l'équité du temps de parole du 4 janvier au 15 mars 2027, puis l'équité du temps de parole et du temps d'antenne du 16 mars au 4 avril, après la publication de la liste des candidats.",
-      "L'égalité du temps de parole et du temps d'antenne s'applique du 5 au 16 avril 2027 pour le premier tour, puis du 19 au 30 avril pour le second tour. La recommandation vise aussi certains services à la demande, dont des chaînes de créateurs de contenus."
+      "Selon la recommandation de l'Arcom du 4 novembre 2026, les radios et télévisions appliquent l'équité du temps de parole à partir du 4 janvier 2027, puis l'équité du temps de parole et d'antenne après la publication de la liste des candidats, et l'égalité pendant la campagne officielle. La recommandation a été rédigée pour un scrutin les 18 avril et 2 mai : au 24 décembre 2026, la page de l'Arcom mentionne encore ces dates.",
+      "La recommandation vise aussi certains services à la demande, dont des chaînes de créateurs de contenus."
     ],
     "related": ["election-presidentielle", "desinformation"],
     "sources": [
@@ -877,6 +883,12 @@
         "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
         "date": "2026-12-03",
         "kind": "statistique"
+      },
+      {
+        "title": "Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée (LCP)",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+        "date": "2026-12-23",
+        "kind": "presse"
       }
     ],
     "lastVerified": "2026-11-08"

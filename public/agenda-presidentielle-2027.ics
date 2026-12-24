@@ -5,47 +5,47 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Voter en 2027 — Polithèque
 BEGIN:VEVENT
-UID:presidentielle-2027-date-limite-d-inscription-2027-03-12@politheque.rev
+UID:presidentielle-2027-date-limite-d-inscription-2027-03-05@politheque.rev
  aamp.com
 DTSTAMP:20261109T000000Z
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270313
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
 SUMMARY:Élection présidentielle 2027 : Date limite d'inscription
 DESCRIPTION:Date calculée. Sixième vendredi précédant le scrutin (code 
- électoral\, article L17)\, appliqué au premier tour du 18 avril 2027. D
+ électoral\, article L17)\, appliqué au premier tour du 11 avril 2027. D
  émarches et sources : https://politheque.revaamp.com/elections/presidenti
  elle-2027/voter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:presidentielle-2027-date-limite-dans-les-cas-derogatoires-2027-04-08@po
+UID:presidentielle-2027-date-limite-dans-les-cas-derogatoires-2027-04-01@po
  litheque.revaamp.com
 DTSTAMP:20261109T000000Z
-DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270409
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
 SUMMARY:Élection présidentielle 2027 : Date limite dans les cas dérogato
  ires
 DESCRIPTION:Date calculée. Dixième jour précédant le premier tour (code
-  électoral\, articles L30 à L32)\, appliqué au premier tour du 18 avril
+  électoral\, articles L30 à L32)\, appliqué au premier tour du 11 avril
   2027. Démarches et sources : https://politheque.revaamp.com/elections/pr
  esidentielle-2027/voter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:presidentielle-2027-1er-tour-2027-04-18@politheque.revaamp.com
+UID:presidentielle-2027-1er-tour-2027-04-11@politheque.revaamp.com
 DTSTAMP:20261109T000000Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
 SUMMARY:Élection présidentielle 2027 : 1er tour
 DESCRIPTION:Jour du scrutin. Démarches et sources : https://politheque.rev
  aamp.com/elections/presidentielle-2027/voter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:presidentielle-2027-2nd-tour-2027-05-02@politheque.revaamp.com
+UID:presidentielle-2027-2nd-tour-2027-04-25@politheque.revaamp.com
 DTSTAMP:20261109T000000Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
 SUMMARY:Élection présidentielle 2027 : 2nd tour
 DESCRIPTION:Jour du scrutin. Démarches et sources : https://politheque.rev
  aamp.com/elections/presidentielle-2027/voter

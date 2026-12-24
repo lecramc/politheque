@@ -6,11 +6,13 @@ import {
 } from '@/src/programmes/models/candidates.copy';
 import { calculatedDateText } from '@/src/programmes/models/contenus-2027';
 import type {
+  Candidacy,
   CandidateProgrammeState,
   DeclaredCandidate,
   FaqEntry,
   Party,
   Source,
+  WithdrawnCandidate,
 } from '@/src/programmes/models/programme.model';
 import { formatLongDate, formatPartialDate } from '@/src/programmes/models/seo/dates';
 import { partyHref } from '@/src/programmes/models/seo/party-sections';
@@ -51,7 +53,7 @@ const programmeOf = (state: CandidateProgrammeState, url?: string) => ({
 
 const fromParty = (party: Party, electionId: string): CandidateEntry[] => {
   const candidacy = party.candidacies[electionId];
-  return candidacy
+  return candidacy && candidacy.status !== 'retire'
     ? [
         {
           id: party.id,
@@ -108,7 +110,7 @@ export const sortKeyOf = (fullName: string): string =>
     .filter((word, index) => index > 0 || !DROPPED.has(word.toLowerCase()))
     .join(' ');
 
-const byFamilyName = (a: CandidateEntry, b: CandidateEntry) =>
+const byFamilyName = (a: { name: string }, b: { name: string }) =>
   sortKeyOf(a.name).localeCompare(sortKeyOf(b.name), 'fr') || a.name.localeCompare(b.name, 'fr');
 
 export function buildCandidateList(
@@ -120,6 +122,38 @@ export function buildCandidateList(
     byFamilyName
   );
 }
+
+/**
+ * Candidatures retirées : celles des fiches de partis et celles des autres candidats, au même
+ * gabarit, classées comme la liste.
+ */
+export function buildWithdrawnList(
+  parties: Party[],
+  others: WithdrawnCandidate[],
+  electionId: string
+): WithdrawnCandidate[] {
+  const fromParties = parties.flatMap((party) => {
+    const candidacy = party.candidacies[electionId];
+    return candidacy?.status === 'retire'
+      ? [
+          {
+            id: party.id,
+            name: candidacy.candidateName,
+            date: candidacy.candidateDate ?? '',
+            summary: candidacy.candidateSummary ?? candidacy.candidate,
+            sources: candidacy.candidateSources ?? [],
+          },
+        ]
+      : [];
+  });
+  return [...fromParties, ...others].sort(byFamilyName);
+}
+
+/** Ligne de candidature d'une liste de partis : le retrait est dit, jamais tu. */
+export const candidacyLine = (candidacy: Pick<Candidacy, 'status' | 'candidateName'>): string =>
+  candidacy.status === 'retire'
+    ? `${UNIFORM_STATUS_LABELS.retire} : ${candidacy.candidateName}`
+    : `Candidature : ${candidacy.candidateName}`;
 
 export const SPONSORSHIP_FAQ_ID = 'parrainages';
 

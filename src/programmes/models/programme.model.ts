@@ -116,7 +116,13 @@ export interface PartyHistory {
 }
 
 /** Candidature d'un parti à une élection donnée, avec le programme présenté pour ce scrutin. */
-export type CandidacyStatus = 'declare' | 'investi' | 'designe' | 'annonce' | 'pressenti';
+export type CandidacyStatus =
+  | 'declare'
+  | 'investi'
+  | 'designe'
+  | 'annonce'
+  | 'pressenti'
+  | 'retire';
 
 /** État du programme présidentiel : liste fermée, affichée en une ligne sous « Ce qu'il propose ». */
 export type ProgrammeState = 'publie' | 'partiel' | 'non-publie';

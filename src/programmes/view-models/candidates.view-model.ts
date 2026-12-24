@@ -3,6 +3,7 @@ import { createSelector } from 'reselect';
 import { SPONSORSHIP_NOTE } from '@/src/programmes/models/candidates.copy';
 import {
   buildCandidateList,
+  buildWithdrawnList,
   CANDIDATES_PAGE_INTRO,
   SPONSORSHIP_FAQ_ID,
   candidatesDeadlineNote,
@@ -22,7 +23,8 @@ export const candidatesViewModel = () =>
     const file = catalog?.candidates;
     const entries =
       catalog && file ? buildCandidateList(catalog.parties, file.candidates, file.electionId) : [];
-    const withdrawn = file?.withdrawn ?? [];
+    const withdrawn =
+      catalog && file ? buildWithdrawnList(catalog.parties, file.withdrawn, file.electionId) : [];
     return {
       status,
       meta: catalog ? candidatesMeta(catalog) : null,

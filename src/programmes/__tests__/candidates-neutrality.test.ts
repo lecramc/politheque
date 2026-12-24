@@ -10,6 +10,11 @@ const catalog = buildStaticCatalog();
 const { candidates } = catalog;
 const ELECTION = candidates.electionId;
 const entries = buildCandidateList(catalog.parties, candidates.candidates, ELECTION);
+/** Une candidature de parti retirée sort de la liste et rejoint les retraits. */
+const partiesInList = catalog.parties.filter((p) => {
+  const status = p.candidacies[ELECTION]?.status;
+  return status !== undefined && status !== 'retire';
+}).length;
 const ISO_DAY_OR_MONTH = /^\d{4}-\d{2}(-\d{2})?$/;
 
 describe('Feature: neutralité de la liste des candidats', () => {
@@ -29,8 +34,7 @@ describe('Feature: neutralité de la liste des candidats', () => {
   });
 
   it('should list every candidate of the ten parties and of the data file, once', () => {
-    const fromParties = catalog.parties.filter((p) => p.candidacies[ELECTION]).length;
-    expect(entries).toHaveLength(fromParties + candidates.candidates.length);
+    expect(entries).toHaveLength(partiesInList + candidates.candidates.length);
     expect(new Set(entries.map((e) => e.id)).size).toBe(entries.length);
   });
 
@@ -44,7 +48,7 @@ describe('Feature: neutralité de la liste des candidats', () => {
     for (const entry of linked) {
       expect(entry.programmeHref).toBe(`/partis/${entry.id}/programme-2027`);
     }
-    expect(linked).toHaveLength(catalog.parties.filter((p) => p.candidacies[ELECTION]).length);
+    expect(linked).toHaveLength(partiesInList);
   });
 });
 

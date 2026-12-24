@@ -65,6 +65,8 @@ const candidacyClause = (candidacy: Candidacy, party: string, election: string):
   const f = isFeminine(candidacy.statusLabel);
   const theCandidate = f ? 'la candidate' : 'le candidat';
   switch (candidacy.status) {
+    case 'retire':
+      return `la candidature de ${name} ${toThe(election)} pour ${party} a été retirée`;
     case 'declare':
       return `${name} est ${theCandidate} ${f ? 'déclarée' : 'déclaré'} ${ofParty(party)} pour ${election}`;
     case 'investi':

@@ -74,6 +74,7 @@ const STATUS_LABELS: Record<string, string[]> = {
   investi: ['Candidat investi', 'Candidate investie'],
   designe: ['Candidat désigné', 'Candidate désignée'],
   pressenti: ['Candidat pressenti', 'Candidate pressentie'],
+  retire: ['Candidature retirée'],
 };
 
 const KINDS = [
@@ -201,7 +202,7 @@ describe('Feature: intégrité des données', () => {
       (_, candidacy) => {
         expect(candidacy.programmeStatus.length).toBeGreaterThan(0);
         expect(candidacy.candidate.startsWith(candidacy.candidateName)).toBe(true);
-        expect(['declare', 'investi', 'designe', 'annonce', 'pressenti']).toContain(
+        expect(['declare', 'investi', 'designe', 'annonce', 'pressenti', 'retire']).toContain(
           candidacy.status
         );
         expect(STATUS_LABELS[candidacy.status], `${party.id}: ${candidacy.statusLabel}`).toContain(

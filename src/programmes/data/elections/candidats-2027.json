@@ -564,47 +564,6 @@
       }
     },
     {
-      "id": "bernard-cazeneuve",
-      "name": "Bernard Cazeneuve",
-      "status": "intention",
-      "statusLabel": "Intention de candidature annoncée",
-      "date": "2026-04-28",
-      "affiliation": "La Convention",
-      "role": "Ancien Premier ministre",
-      "summary": "Bernard Cazeneuve s'est dit le 28 avril 2026 « prêt à être candidat », ce qu'Europe 1 a présenté comme une annonce de candidature, puis a publié le 15 juillet 2026 une « lettre aux Français » exposant son projet, sans s'être déclaré officiellement candidat selon Public Sénat et LCP.",
-      "sources": [
-        {
-          "title": "Présidentielle 2027 : Bernard Cazeneuve annonce sa candidature (Europe 1, d'après Le Figaro)",
-          "url": "https://www.europe1.fr/politique/presidentielle-2027-bernard-cazeneuve-annonce-sa-candidature-le-barrage-a-jean-luc-melenchon-se-precise-929339",
-          "date": "2026-04-29",
-          "kind": "presse"
-        },
-        {
-          "title": "Présidentielle 2027 : Bernard Cazeneuve fait part de sa « volonté pleine et entière » d'être candidat (LCP)",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre",
-          "date": "2026-05-19",
-          "kind": "presse"
-        },
-        {
-          "title": "Présidentielle 2027 : « L'objectif » de Bernard Cazeneuve est de « devenir président de la République » (LCP)",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-l-objectif-de-bernard-cazeneuve-est-de-devenir-president-de-la",
-          "date": "2026-07-30",
-          "kind": "presse"
-        },
-        {
-          "title": "Présidentielle 2027 : « La candidature de Bernard Cazeneuve traduit la difficulté de notre personnel politique à se renouveler », selon Bruno Cautrès (Public Sénat)",
-          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-la-candidature-de-bernard-cazeneuve-traduit-la-difficulte-de-notre-personnel-politique-a-se-renouveler-selon-bruno-cautres",
-          "date": "2026-07-17",
-          "kind": "presse"
-        }
-      ],
-      "officialSite": "https://www.la-convention.fr/",
-      "programme": {
-        "state": "partiel",
-        "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf"
-      }
-    },
-    {
       "id": "jean-lassalle",
       "name": "Jean Lassalle",
       "status": "intention",
@@ -747,6 +706,26 @@
           "title": "Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann (franceinfo)",
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html",
           "date": "2026-12-03",
+          "kind": "presse"
+        }
+      ]
+    },
+    {
+      "id": "bernard-cazeneuve",
+      "name": "Bernard Cazeneuve",
+      "date": "2026-12-18",
+      "summary": "Bernard Cazeneuve, qui s'était dit « prêt à être candidat » le 28 avril 2026, a apporté le 18 décembre 2026 son soutien à la candidature de Raphaël Glucksmann.",
+      "sources": [
+        {
+          "title": "Présidentielle 2027 : Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann (LCP)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+          "date": "2026-12-18",
+          "kind": "presse"
+        },
+        {
+          "title": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle (franceinfo)",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+          "date": "2026-12-18",
           "kind": "presse"
         }
       ]

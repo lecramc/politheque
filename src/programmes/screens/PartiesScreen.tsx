@@ -12,6 +12,7 @@ import { tv } from '@/src/core/web/tv';
 import { OtherPartyCard } from '@/src/programmes/components/OtherPartyCard';
 import { Page } from '@/src/programmes/components/Page';
 import { PartyRow, RowGroup } from '@/src/programmes/components/PartyRow';
+import { candidacyLine } from '@/src/programmes/models/candidates.service';
 import { rubricMeta } from '@/src/programmes/models/seo/page-meta';
 import { pageMetaViewModel } from '@/src/programmes/view-models/page-meta.view-model';
 import { partiesViewModel } from '@/src/programmes/view-models/parties.view-model';
@@ -111,7 +112,7 @@ export default function PartiesScreen() {
               const founded = party.history
                 ? `Fondé en ${party.history.founded.match(/\d{4}/)?.[0] ?? ''}`
                 : '';
-              const candidate = candidacy ? `Candidature : ${candidacy.candidateName}` : '';
+              const candidate = candidacy ? candidacyLine(candidacy) : '';
               return (
                 <PartyRow
                   key={party.id}
